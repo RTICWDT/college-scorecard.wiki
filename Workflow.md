@@ -34,20 +34,19 @@ npm install
 npm install --dev
 ```
 
-When that's done, you can rebuild the JS files with:
+When that's done, you can rebuild the JS files once with:
 
 ```
 npm run build
 ```
 
-Or you can run the watcher, which will detect changes and incrementally rebuild files as you go:
+Or you can run the watcher, which will detect changes and incrementally rebuild as you work on them:
 
 ```
 npm run watch
 ```
 
-#### Please Note
-* **You must commit the built JavaScript files** (`js/picc.js` and its accompanying [source map](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/), `js/picc.js.map`) in order for your change to propagate to the site.
+:warning: **You must commit the built JavaScript files** (`js/picc.js` and its accompanying [source map](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/), `js/picc.js.map`) in order for your change to propagate to the site.
 
 ## Workflow
 
