@@ -87,7 +87,8 @@ All changes should originate as one or more pull requests ("PRs") to the `dev` b
 * After your changes have been merged to `dev`, you and/or a designated project team member should test them again on [Federalist](https://federalist.18f.gov/preview/18F/college-choice/dev/).
 * When the PR is merged or closed, **delete the feature branch** using this button:
 
-  ![image](https://cloud.githubusercontent.com/assets/113896/9795907/225a8224-57a8-11e5-8777-36a31901f1de.png)
+  ![image](https://cloud.githubusercontent.com/assets/113896/9797100/40c0b796-57ae-11e5-8897-3f83d9c9bb86.png)
+
 
 
 ### Tagging Releases
