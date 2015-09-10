@@ -69,11 +69,11 @@ All changes should originate as one or more pull requests ("PRs") to the `dev` b
 
     ```sh
     # check out the dev branch
-    git co dev
+    git checkout dev
     # update your local branch
     git pull
     # switch back to your feature branch
-    git co my-feature
+    git checkout my-feature
     # merge dev -> your branch
     git merge dev
     # if you see merge conflicts in js/picc.js and/or js/picc.js.map, rebuild:
