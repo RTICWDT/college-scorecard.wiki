@@ -21,7 +21,7 @@ API:
 Then run:
 
 ```
-jeykll serve --baseurl='' --config _config.yml,_config.local.yml
+jekyll serve --baseurl='' --config _config.yml,_config.local.yml
 ```
 
 Jekyll watches the HTML and Sass source files, and will rebuild the site automatically whenever you update them.
